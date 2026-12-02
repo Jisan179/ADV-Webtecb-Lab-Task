@@ -1,0 +1,32 @@
+{
+  "extends": "../app/tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "next": [
+        "../app/node_modules/next"
+      ],
+      "next/*": [
+        "../app/node_modules/next/*"
+      ],
+      "react": [
+        "../app/node_modules/@types/react"
+      ],
+      "react/*": [
+        "../app/node_modules/@types/react/*"
+      ]
+    },
+    "typeRoots": [
+      "../app/node_modules/@types"
+    ],
+    "incremental": false
+  },
+  "include": [
+    "../app/next-env.d.ts",
+    "registration/**/*.ts",
+    "registration/**/*.tsx",
+    "*.d.ts"
+  ],
+  "exclude": [
+    "../app/node_modules"
+  ]
+}

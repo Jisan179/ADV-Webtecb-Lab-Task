@@ -1,0 +1,15 @@
+{
+  "name": "Lab Task 1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "pnpm --dir app dev",
+    "build": "pnpm --dir app build",
+    "start": "pnpm --dir app start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
